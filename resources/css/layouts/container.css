@@ -1,0 +1,52 @@
+/* ======================================== */
+/* SCOPE88 DESIGN SYSTEM: CONTAINER  */
+/* ======================================== */
+
+.s88-l-container
+{
+    width: 100%;
+    margin: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--xs
+{
+    width: var(--s88-container-xs);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--sm
+{
+    width: var(--s88-container-sm);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--md
+{
+    width: var(--s88-container-md);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--lg
+{
+    width: min(var(--s88-container-lg), 90%);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--xl
+{
+    width: var(--s88-container-xl);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}
+
+.s88-l-container--full
+{
+    width: var(--s88-container-full);
+    margin-inline: auto;
+    padding-inline: var(--s88-gutter);
+}

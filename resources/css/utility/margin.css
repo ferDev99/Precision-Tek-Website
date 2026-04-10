@@ -1,0 +1,153 @@
+/* ======================================== */
+/* SCOPE88 DESIGN SYSTEM: MARGIN  */
+/* ======================================== */
+
+.s88-u-margin-top
+{
+    margin-top: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-top
+{
+    margin-top: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-top
+{
+    margin-top: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-top
+{
+    margin-top: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-top
+{
+    margin-top: var(--s88-spacing-xl);
+}
+
+.s88-u-margin-bottom
+{
+    margin-bottom: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-bottom
+{
+    margin-bottom: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-bottom
+{
+    margin-bottom: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-bottom
+{
+    margin-bottom: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-bottom
+{
+    margin-bottom: var(--s88-spacing-xl);
+}
+
+.s88-u-margin-left
+{
+    margin-left: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-left
+{
+    margin-left: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-left
+{
+    margin-left: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-left
+{
+    margin-left: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-left
+{
+    margin-left: var(--s88-spacing-xl);
+}
+
+.s88-u-margin-right
+{
+    margin-right: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-right
+{
+    margin-right: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-right
+{
+    margin-right: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-right
+{
+    margin-right: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-right
+{
+    margin-right: var(--s88-spacing-xl);
+}
+
+.s88-u-margin-block
+{
+    margin-block: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-block
+{
+    margin-block: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-block
+{
+    margin-block: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-block
+{
+    margin-block: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-block
+{
+    margin-block: var(--s88-spacing-xl);
+}
+
+.s88-u-margin-inline
+{
+    margin-inline: var(--s88-spacing-xs);
+}
+
+.s88-u-margin--sm-inline
+{
+    margin-inline: var(--s88-spacing-sm);
+}
+
+.s88-u-margin--md-inline
+{
+    margin-inline: var(--s88-spacing-md);
+}
+
+.s88-u-margin--lg-inline
+{
+    margin-inline: var(--s88-spacing-lg);
+}
+
+.s88-u-margin--xl-inline
+{
+    margin-inline: var(--s88-spacing-xl);
+}

@@ -1,0 +1,63 @@
+@import url('/resources/css/layouts/header.css');
+@import url('/resources/css/layouts/footer.css');
+@import url('/resources/css/layouts/offcanvas.css');
+@import url('/resources/css/variables.css');
+@import url('/resources/css/layouts/container.css');
+@import url('/resources/css/base.css');
+
+@import url('/resources/css/utility/margin.css');
+@import url('/resources/css/utility/padding.css');
+@import url('/resources/css/utility/text.css');
+
+@import url('/resources/css/components/badge.css');
+
+/* ========== PAGES ========== */
+
+/* HOME */
+@import url('/resources/css/pages/home/hero.css');
+@import url('/resources/css/pages/home/catalogue.css');
+@import url('/resources/css/pages/home/autoservice.css');
+@import url('/resources/css/pages/home/partner.css');
+@import url('/resources/css/pages/home/why-choose.css');
+@import url('/resources/css/pages/home/about-us.css');
+@import url('/resources/css/pages/home/contact-us.css');
+@import url('/resources/css/pages/home/map.css');
+
+/* ALL TIRES */
+@import url('/resources/css/pages/all-tires.css');
+
+/* SERVICES */
+@import url('/resources/css/pages/services.css');
+
+/* PARTS */
+@import url('/resources/css/pages/parts.css');
+
+/* PROMO */
+@import url('/resources/css/pages/promo.css');
+
+/* ABOUT US */
+@import url('/resources/css/pages/about-us.css');
+
+/* CONTACT US */
+@import url('/resources/css/pages/contact-us.css');
+
+/* PRODUCT */
+@import url('/resources/css/pages/product.css');
+
+/* =========================================================== */
+/* COMPONENTS */
+/* =========================================================== */
+
+/* ===== BUTTON ===== */
+@import url("/resources/css/components/button.css");
+@import url("/resources/css/components/card.css");
+@import url("/resources/css/components/grid.css");
+@import url("/resources/css/components/badge.css");
+@import url("/resources/css/components/flex.css");
+
+/* =========================================================== */
+/* UTILITIES */
+/* =========================================================== */
+@import url("/resources/css/utility/text.css");
+@import url("/resources/css/utility/margin.css");
+@import url("/resources/css/utility/padding.css");

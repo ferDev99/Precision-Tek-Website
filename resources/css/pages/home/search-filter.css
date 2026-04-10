@@ -1,0 +1,65 @@
+/* ====================================== */
+/* SEARCH & FILTER SECTION */
+/* ====================================== */
+.search-tire-section
+{
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    padding-block: clamp(40px, 10vw, 100px);
+}
+
+.search-filter
+{
+    margin-top: clamp(24px, 4vw, 32px);
+    width: 100%;
+}
+
+.search-filter form
+{
+    background-color: var(--clr-grey-400);
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    align-items: center;
+}
+
+.search-filter form input,
+.search-filter form select,
+.search-filter form .search-btn
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-filter form input,
+.search-filter form select,
+.search-filter .search-btn button
+{
+    padding: 10px;
+}
+
+.search-filter form input,
+.search-filter form select,
+.search-filter .search-btn button
+{
+    border: none;
+    outline: none;
+}
+
+.search-filter form select
+{
+    appearance: none;
+    cursor: pointer;
+}
+
+.search-filter .search-btn button
+{
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--clr-white);
+    background-color: var(--clr-grey-600);
+}

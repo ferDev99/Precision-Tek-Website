@@ -1,0 +1,425 @@
+.catalogue-section
+{
+    width: 100%;
+    min-height: auto;
+    padding-block: clamp(40px, 10vh, 80px);
+    position: relative;
+}
+
+.s88-catalogue
+{
+    position: relative;
+    width: 100%;
+    min-height: auto;
+}
+
+/* ================================================ */
+/* SEARCH AND FILTER */
+/* ================================================ */
+.s88-catalogue-finder
+{
+    position: static;
+    width: 100%;
+    min-height: auto;
+
+    background-color: var(--s88-color-night);
+    padding: var(--s88-spacing-md);
+
+    border-radius: var(--s88-border-raidus-lg);
+    border: 2px solid var(--s88-color-gray-800);
+
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* ===== INPUT ===== */
+.s88-catalogue__input-wrapper
+{
+    display: flex;
+    align-items: center;
+
+    flex: 5;
+    width: 100%;
+    height: auto;
+
+    border-radius: var(--s88-border-raidus-md);
+    background-color: var(--s88-color-gray-800);
+    padding-inline: var(--s88-spacing-md);
+}
+
+.s88-catalogue__input
+{
+    width: 100%;
+    outline: none;
+    border: none;
+
+    padding-block: var(--s88-spacing-md);
+    background-color: transparent;
+    color: var(--s88-color-white);
+    font-size: var(--s88-font-size-based);
+}
+
+.s88-catalogue__input:focus
+{
+    color: var(--s88-color-white);
+}
+
+.s88-catalogue__input::placeholder
+{
+    color: var(--s88-color-gray-500);
+}
+
+.s88-catalogue__dropdown-icon
+{
+    font-size: var(--s88-font-size-based);
+    font-weight: 500;
+    color: var(--s88-color-white);
+}
+
+/* ===== DROPDOWN ===== */
+.s88-catalogue__dropdown
+{
+    flex: 2;
+    width: 100%;
+    height: auto;
+
+    background-color: var(--s88-color-gray-800);
+    padding-inline: var(--s88-spacing-md);
+    border-radius: var(--s88-border-raidus-md);
+
+    position: relative;
+    cursor: pointer;
+}
+
+.s88-catalogue__dropdown-menu
+{
+    padding-block: var(--s88-spacing-md);
+    width: 100%;
+    height: auto;
+}
+
+.s88-catalogue__dropdown-link
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* ===== DROPDOWN SUBMENU ===== */
+.s88-catalogue__dropdown-submenu
+{
+    position: absolute;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    top: 50px;
+    left: 0;
+
+    background-color: var(--s88-color-gray-800);
+    padding: var(--s88-spacing-md); /* Remove vertical padding when closed */
+    border-bottom-left-radius: var(--s88-border-raidus-md);
+    border-bottom-right-radius: var(--s88-border-raidus-md);
+
+    /* The Magic: Transition */
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.s88-catalogue__dropdown-item.active .s88-catalogue__dropdown-submenu
+{
+    max-height: 180px;
+    opacity: 1;
+    transform: translateY(0);
+    padding: var(--s88-spacing-md);
+    pointer-events: auto;
+    overflow-y: auto;
+}
+
+.s88-catalogue__dropdown-icon
+{
+    transition: transform 0.3s ease;
+}
+
+.actvie .s88-catalogue__dropdown-icon
+{
+    transform: rotate(180deg);
+}
+
+.s88-catalogue__dropdown-subitem
+{
+    padding-block: var(--s88-spacing-sm);
+    padding-inline: var(--s88-spacing-md);
+    transition: 0.3s ease-in-out, transform 0.3s ease;
+}
+
+.s88-catalogue__dropdown-subitem:hover
+{
+    background-color: var(--s88-color-gray-600);
+}
+
+.s88-catalogue__dropdown-sublink
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--s88-color-white);
+    font-weight: 600;
+    font-size: var(--s88-font-size-based);
+}
+
+/* ===== BUTTON ===== */
+.s88-catalogue__button
+{
+    flex: 1;
+    width: 100%;
+    height: auto;
+
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.s88-catalogue__button button
+{
+    width: 100%;
+    background-color: var(--s88-color-white);
+    border: none;
+    padding-inline: var(--s88-spacing-xl);
+    padding-block: var(--s88-spacing-md);
+    border-radius: var(--s88-border-raidus-md);
+}
+
+/* IS DISABLED */
+.is-disabled
+{
+    cursor: not-allowed !important;
+    pointer-events: none;
+    opacity: 0.5;
+}
+/* IS DISABLED END HERE */
+
+/* ================================================ */
+/* FEATURE SHOWCASE TIRE */
+/* ================================================ */
+.s88-catalogue-showcase
+{
+    position: relative;
+    width: 100%;
+}
+
+.s88-catalogue-showcase__header
+{
+    margin-top: clamp(24px, 4vw, 32px);
+}
+
+.s88-catalogue-showcase__brand
+{
+    margin-top: clamp(12px, 4vw, 24px);
+}
+
+.s88-catalogue-showcase__wrapper
+{
+    display: flex;
+    gap: 20px;
+}
+
+.s88-catalogue-showcase__figure
+{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.s88-catalogue-showcase__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+    opacity: 0.5;
+}
+
+.s88-catalogue-showcase__image:hover
+{
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* ================================================ */
+/* GRID TIRE LIST FEATURE */
+/* ================================================ */
+.s88-catalogue-showcase-grid
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: var(--s88-margin-xl);
+    width: 100%;
+}
+
+.s88-catalogue-showcase-grid__card
+{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.s88-catalogue-showcase-card__inner
+{
+    width: 100%;
+    height: 345px;
+    background-color: var(--s88-color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s88-catalogue-showcase-grid__figure
+{
+    width: 250px;
+    height: 250px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.s88-catalogue-showcase-grid__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-catalogue-showcase-grid__card:hover .s88-catalogue-showcase-grid__image
+{
+    transform: scale(1.1);
+}
+
+/* Pagination Dots - Desktop (Hidden) */
+.s88-catalogue-showcase-grid__pagination
+{
+    display: none;
+}
+
+/* ================================================ */
+/* RESPONSIVE DESIGN - TABLET & MOBILE */
+/* ================================================ */
+@media (max-width: 768px)
+{
+    /* Search and Filter */
+    .s88-catalogue-finder__form
+    {
+        padding: 16px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .s88-catalogue-finder__search,
+    .s88-catalogue-finder__dropdown,
+    .s88-catalogue-finder__button
+    {
+        height: 36px;
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* Feature Showcase */
+    .s88-catalogue-showcase__wrapper
+    {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    /* Grid Tire List Feature - Carousel */
+    .s88-catalogue-showcase-grid
+    {
+        display: flex;
+        gap: 16px;
+        margin-top: 20px;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 50px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .s88-catalogue-showcase-grid::-webkit-scrollbar
+    {
+        display: none;
+    }
+
+    .s88-catalogue-showcase-grid__card
+    {
+        min-width: 100%;
+        scroll-snap-align: center;
+        scroll-snap-stop: always;
+    }
+
+    .s88-catalogue-showcase-card__inner
+    {
+        width: 100%;
+    }
+
+    /* Pagination Dots */
+    .s88-catalogue-showcase-grid__pagination
+    {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: -40px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .s88-catalogue-showcase-grid__dot
+    {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: none;
+        background-color: var(--s88-color-gray-500);
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+    }
+
+    .s88-catalogue-showcase-grid__dot.active
+    {
+        background-color: var(--s88-color-red);
+    }
+
+    .s88-catalogue-finder__box
+    {
+        margin-top: clamp(10px, 3vw, 16px);
+    }
+
+    .s88-catalogue-showcase
+    {
+        margin-top: clamp(24px, 3vw, 40px);
+    }
+
+    .s88-catalogue-showcase__header
+    {
+        margin-top: clamp(16px, 3vw, 24px);
+    }
+
+    .s88-catalogue-showcase__brand
+    {
+        margin-top: clamp(10px, 3vw, 16px);
+    }
+
+    .s88-catalogue-finder
+    {
+        display: flex;
+        flex-direction: column;
+    }
+}

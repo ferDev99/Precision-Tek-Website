@@ -1,0 +1,145 @@
+.s88-inventory-hero
+{
+    min-height: 60dvh;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/auto-parts.avif") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.s88-inventory
+{
+    width: 100%;
+    min-height: auto;
+}
+
+.s88-inventory__wrapper
+{
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.s88-inventory__input
+{
+    border-bottom: 2px solid var(--s88-color-white);
+    padding-block: 10px;
+    width: 345px;
+    height: auto;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.s88-inventory__input input
+{
+    border: none;
+    background-color: transparent;
+    outline: none;
+    width: 100%;
+    height: auto;
+}
+
+.s88-inventory__input input:focus
+{
+    color: var(--s88-color-white);
+}
+
+/* INVENTORY GRID LIST */
+
+.s88-inventory__grid-list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.s88-inventory__grid-card
+{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.s88-inventory__grid-figure
+{
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+    background-color: var(--s88-color-white);
+}
+
+.s88-inventory__grid-image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-inventory__grid-image:hover
+{
+    transform: scale(1.1);
+}
+
+.s88-inventory__grid-info
+{
+    margin-top: 24px;
+}
+
+/* LOAD MORE BUTTON */
+
+.s88-inventory__load-btn
+{
+    width: 100%;
+    text-align: center;
+}
+
+.s88-inventory__load-btn button
+{
+    background-color: var(--s88-color-white);
+    color: var(--color-black);
+    border: none;
+    outline: none;
+    padding: 10px;
+    margin-top: 32px;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-inventory__load-btn button:hover
+{
+    background-color: var(--s88-color-red);
+    color: var(--s88-color-white);
+}
+
+@media (max-width: 768px)
+{
+
+    .s88-inventory__input
+    {
+        width: 100%;
+        display: flex;
+    }
+
+    .s88-inventory__count
+    {
+        display: none;
+    }
+
+    .s88-inventory__grid-list
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .s88-inventory__grid-figure
+    {
+        width: 100%;
+        height: auto;
+    }
+}

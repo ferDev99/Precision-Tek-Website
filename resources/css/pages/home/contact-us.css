@@ -1,0 +1,38 @@
+/* ====================================== */
+/* CALL TO ACTION SECTION */
+/* ====================================== */
+.s88-appointment
+{
+    width: 100%;
+    min-height: 800px;
+    background: linear-gradient(0deg,#00000000, #000000), linear-gradient(180deg,#00000000, #000000), url("/assets/images/wheel-alignment.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.s88-appointment__content
+{
+    text-align: center;
+    margin: auto;
+    color: #fff;
+}
+
+.s88-appointment__btn-link {
+    display: inline-block;
+    background-color: #a30000;
+    padding: 12px 25px;
+    font-weight: bold;
+    margin-top: 32px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-appointment__btn-link:hover {
+    background-color: #fff;
+    color: #000;
+}

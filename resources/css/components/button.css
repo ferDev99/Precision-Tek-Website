@@ -1,0 +1,67 @@
+/* DEFAULT */
+.s88-c-btn
+{
+    padding: var(--s88-spacing-md);
+    border: none;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+    font-size: var(--s88-font-size-base);
+    font-weight: bold;
+}
+
+.s88-c-btn--full-width
+{
+    width: 100%;
+}
+
+.s88-c-btn-border--black
+{
+    border: 2px solid var(--s88-color-black);
+}
+
+.s88-c-btn--accent
+{
+    background-color: var(--s88-color-red);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--danger
+{
+    background-color: var(--s88-color-red);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--success
+{
+    background-color: var(--s88-color-green);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--primary
+{
+    background-color: var(--s88-color-blue);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--secondary
+{
+    background-color: var(--s88-color-silver);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--info
+{
+    background-color: var(--s88-color-sky);
+    color: var(--s88-color-white);
+}
+
+.s88-c-btn--light
+{
+    background-color: var(--s88-color-white);
+    color: var(--s88-color-black);
+}

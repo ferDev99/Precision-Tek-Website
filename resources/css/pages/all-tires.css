@@ -1,0 +1,428 @@
+/* HERO */
+.s88-tires-hero
+{
+    width: 100%;
+    min-height: 60dvh;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/all.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+/* OFFCANVAS BUTTON FILTER */
+.s88-tires__offcanvas-filter
+{
+    display: none;
+}
+
+.s88-tires__offcanvas-btn
+{
+    display: none;
+}
+
+/* TOOLBAR */
+.s88-tires__toolbar
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.s88-tires__toolbar-search
+{
+    border-bottom: 2px solid var(--s88-color-white);
+    width: 630px;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: var(--s88-padding-xs);
+}
+
+.s88-tires__toolbar-input
+{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: var(--s88-color-white);
+    width: 100%;
+    font-size: var(--s88-font-size-based);
+}
+
+.s88-tires__wrapper
+{
+    display: flex;
+    gap: 20px;
+}
+
+/* FILTER */
+.s88-tires__filter
+{
+    width: 360px;
+    position: sticky;
+    top: 180px;
+    height: fit-content;
+}
+
+.s88-tires__filter-search
+{
+    border-bottom: 2px solid var(--s88-color-white);
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: var(--s88-padding-xs);
+}
+
+.s88-tires__filter-input
+{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: var(--s88-color-white);
+    font-size: var(--s88-font-size-based);
+}
+
+.s88-tires__filter-header h4
+{
+    font-family: var(--s88-font-family-sans-serif);
+    font-size: var(--fs-base);
+}
+
+/* INNER FILTER */
+.s88-tires__filter-li
+{
+    padding-block: 10px;
+    border-bottom: 2px solid var(--s88-color-white);
+}
+
+.s88-tires__sub-menu
+{
+    height: 250px;
+    overflow-y: scroll;
+}
+
+.s88-tires__sub-menu::-webkit-scrollbar
+{
+    width: 5px;
+}
+
+.s88-tires__sub-menu::-webkit-scrollbar-track
+{
+    background-color: var(--s88-color-gray-700);
+}
+
+.s88-tires__sub-menu::-webkit-scrollbar-thumb
+{
+    background-color: var(--s88-color-gray-500);
+}
+
+.s88-tires__filter-li:nth-child(1)
+{
+    border-top: 2px solid var(--s88-color-white);
+}
+
+.s88-tires__filter-link
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.s88-tires__sub-item
+{
+    padding-top: 10px;
+    transition: 0.3s ease-in-out;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.s88-tires__sub-item:hover
+{
+    padding-block: 5px;
+    padding-left: 10px;
+    background-color: var(--s88-color-gray-700);
+}
+
+.s88-tires__sub-link
+{
+    display: block;
+    color: var(--s88-color-white);
+}
+
+.s88-tires__filter-clear button
+{
+    width: 100%;
+    padding: 10px;
+    background-color: var(--s88-color-white);
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-family: var(--s88-font-family-sans-serif);
+    transition: 0.3s ease-in-out;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.s88-tires__filter-clear button:hover
+{
+    background-color: var(--s88-color-red);
+    color: var(--color-white);
+}
+
+/* Hide the sub-menu by default */
+.s88-tires__sub-menu
+{
+    display: none;
+    transition: 0.3s ease-in-out;
+}
+
+/* Show the sub-menu ONLY when the parent li has the .active class */
+.s88-tires__filter-li.active .s88-tires__sub-menu
+{
+    display: block;
+}
+
+/* GRID LIST ITEM */
+.s88-tires__grid-list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    row-gap: clamp(1.5rem, 4vw, 3rem);
+    width: 100%;
+    min-height: auto;
+}
+
+.s88-tires__article
+{
+    cursor: pointer;
+}
+
+.s88-tires__box
+{
+    background-color: var(--s88-color-white);
+    width: 265px;
+    height: 265px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s88-tires__figure
+{
+    width: 150px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.s88-tires__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+}
+
+.s88-tires__image:hover
+{
+    transform: scale(1.1);
+}
+
+.s88-tires__info span
+{
+    font-weight: 600;
+}
+
+.s88-tires__button
+{
+    text-align: center;
+}
+
+.s88-tires__button button
+{
+    padding: 10px 20px;
+    font-size: var(--s88-font-size-based);
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    border: none;
+    outline: none;
+    width: 100%;
+    cursor: pointer;
+}
+
+.s88-tires__button button:hover
+{
+    background-color: var(--s88-color-red);
+    color: var(--s88-color-white);
+}
+
+@media (max-width: 768px)
+{    
+    .s88-tires-hero
+    {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .s88-tires__wrapper
+    {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .s88-tires__filter
+    {
+        display: none;
+    }
+
+    .s88-tires__grid-list
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .s88-tires__box
+    {
+        width: 100%;
+    }
+
+    /* OFFCANVAS */
+    .s88-tires__offcanvas-btn
+    {
+        display: block;
+    }
+
+    .s88-tires__offcanvas-btn button
+    {
+        background-color: transparent;
+        border: 2px solid var(--s88-color-white);
+        padding: 10px;
+        border-radius: 4px;
+    }
+
+    .s88-tires__offcanvas-btn button i
+    {
+        font-size: var(--s88-font-size-lg);
+        color: var(--s88-color-white)
+    }
+
+    /* OFFCANVAS SLIDE */
+    .s88-tires__offcanvas-filter
+    {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--s88-color-night);
+        color: var(--color-black);
+        z-index: 1099;
+        padding-block: clamp(20px, 10vw, 40px);
+        overflow-y: auto;
+
+        /* Smooth Transition Setup */
+        visibility: hidden;
+        opacity: 0;
+        transform: translateX(-100%);
+        transition: transform 0.4s ease-in-out, opacity 0.3s ease, visibility 0.4s;
+    }
+
+    .s88-tires__offcanvas-header h3
+    {
+        color: var(--s88-color-white);
+    }
+
+    .s88-tires__offcanvas-filter.s88-tires__offcanvas-active
+    {
+        visibility: visible;
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .s88-tires__offcanvas-filter-close
+    {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .s88-tires__offcanvas-li
+    {
+        width: 100%;
+        padding-block: 20px;
+        border-bottom: 2px solid var(--s88-color-white);
+    }
+
+    .s88-tires-offcanvas-a
+    {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: var(--s88-color-white);
+        font-weight: bold;
+    }
+
+    .s88-tires-offcanvas-a i
+    {
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+
+    /* Hide the sub-menu by default */
+    .s88-tires__offcanvas-mega-menu
+    {
+        display: none;
+        transition: 0.3s ease-in-out;
+    }
+
+    /* Show the sub-menu ONLY when the parent li has the .active class */
+    .s88-tires__offcanvas-li.active .s88-tires__offcanvas-mega-menu
+    {
+        display: block;
+    }
+
+    .s88-tires__offcanvas-menu-item
+    {
+        padding-top: var(--s88-spacing-md);
+        font-weight: bold;
+    }
+
+    .s88-tires__offcanvas-filter-clear button
+    {
+        width: 100%;
+        padding: 10px;
+        background-color: transparent;
+        border: 2px solid var(--s88-color-white);
+        outline: none;
+        border-radius: 4px;
+        font-size: var(--s88-font-size-md);
+        font-weight: 600;
+        font-family: var(--s88-font-family-sans-serif);
+        transition: 0.3s ease-in-out;
+        text-transform: uppercase;
+        cursor: pointer;
+    }
+
+    .s88-tires__offcanvas-filter-clear button:hover
+    {
+        background-color: var(--s88-color-red);
+        color: var(--s88-color-white);
+    }
+
+    .s88-tires__offcanvas-btn-close button
+    {
+        background: transparent;
+        border: none;
+        outline: none;
+        cursor: pointer;
+    }
+
+    .s88-tires__offcanvas-btn-close button i
+    {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--s88-color-red);
+    }
+}

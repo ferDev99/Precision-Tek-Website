@@ -1,0 +1,257 @@
+.s88-tire-details
+{
+    width: 100%;
+    min-height: auto;
+    background-color: var(--s88-color-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-block: 100px;
+}
+
+/* FULL DETAIL TIRE */
+.s88-tire-details__return
+{
+    margin-top: 100px;
+}
+
+.s88-tire-details__wrapper
+{
+    display: flex;
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    gap: 50px;
+}
+
+.s88-tire-details__visual
+{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.s88-tire-details__card
+{
+    background-color: var(--s88-color-white);
+    width: 500px;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+}
+
+.s88-tire-details__figure
+{
+
+    width: 300px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.s88-tire-details__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.s88-tire-details__introduction-column
+{
+    width: 100%;
+}
+
+.s88-related
+{
+    width: 100%;
+    min-height: auto;
+    position: relative;
+}
+
+.s88-tire__wrapper
+{
+    display: flex;
+    gap: 1rem;
+}
+
+.s88-tire__box
+{
+    flex: 1;
+}
+
+.s88-tire__label
+{
+    background-color: var(--s88-color-white);
+    color: var(--s88-color-black);
+    font-weight: var(--s88-font-weight-bolder);
+    padding: var(--s88-spacing-sm);
+}
+
+/* CAROUSEL */
+.s88-related__carousel
+{
+    width: 100%;
+    min-height: auto;
+    position: relative;
+}
+
+#carouselTrack
+{
+    overflow: hidden; 
+    width: 100%;
+    position: relative;
+}
+
+.s88-related__carousel-control
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 180px;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: auto;
+}
+
+.s88-related__carousel-btn
+{
+    background-color: var(--s88-color-black);
+    width: 60px;
+    height: 60px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-related__carousel-btn:hover
+{
+    background-color: var(--s88-color-red);
+}
+
+.s88-related__carousel-btn i
+{
+    color: var(--s88-color-white);
+    font-size: var(--fs-xl);
+}
+
+
+/* CAROUSEL IMAGE */
+.s88-related__list-image
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    will-change: transform;
+}
+
+.s88-related__card
+{
+    flex: 0 0 345px;
+}
+
+.s88-related__inner-card
+{
+    background-color: var(--s88-color-white);
+    width: 345px;
+    height: 345px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s88-related__figure
+{
+    width: 200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.s88-related__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-related__inner-card:hover .s88-related__image
+{
+    transform: scale(1.1);
+}
+
+.s88-related__button
+{
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+.s88-related__button button
+{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    background-color: var(--s88-color-white);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: var(--fs-base);
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-related__button button:hover
+{
+    background-color: var(--s88-color-red);
+    color: var(--color-white);
+}
+
+@media (max-width: 768px)
+{
+    .s88-tire-details__return
+    {
+        margin-block: 30px;
+    }
+
+    .s88-tire-details__wrapper
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+
+    .s88-tire-details__visual
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .s88-tire-details__card
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .s88-tire-details__figure
+    {
+        width: 280px;
+    }
+
+    .s88-tire-details__image
+    {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .s88-coursel-active
+    {
+        display: none !important;
+    }
+}

@@ -1,0 +1,109 @@
+/* ====================================== */
+/* PARTNER SECTION */
+/* ====================================== */
+.s88-partner
+{
+    background-color: var(--s88-color-black);
+    width: 100%;
+    min-height: auto;
+    overflow: hidden; /* Essential: Hides logos outside the screen */
+    position: relative;
+    padding-block: clamp(40px, 10vh, 80px);
+}
+
+.s88-partner__content
+{
+    position: relative; /* Essential for the Gradient Fades to attach to */
+    width: 100%;
+}
+
+/* --- 1. THE GRADIENT FADES (Left & Right) --- */
+.s88-partner__content::before,
+.s88-partner__content::after
+{
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 150px;       /* The "Depth" of the fade */
+    height: 100%;
+    z-index: 5;         /* Keeps the fade ABOVE the scrolling logos */
+    pointer-events: none; /* Allows mouse to pass through to the logos */
+}
+
+/* Left Fade: Black to Transparent */
+.s88-partner__content::before
+{
+    left: 0;
+    background: linear-gradient(to right, #000 10%, transparent 100%);
+}
+
+/* Right Fade: Transparent to Black */
+.s88-partner__content::after
+{
+    right: 0;
+    background: linear-gradient(to left, #000 10%, transparent 100%);
+}
+
+.s88-partner__header
+{
+    text-align: center;
+}
+
+.s88-partner__wrapper
+{
+    display: flex;
+    grid-auto-flow: column;
+    grid-auto-columns: 16rem;
+    gap: 2rem;
+    width: max-content;
+    animation: animate 15s linear infinite;
+}
+
+.s88-partner__card
+{
+    width: 300px;
+    height: 110px;
+    background-color: var(--s88-color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.s88-partner__figure
+{
+    aspect-ratio: 1 / 1;
+    width: 160px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.s88-partner__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@keyframes animate
+{
+    to
+    {
+        transform: translateX(calc(-5 * (16rem - 1rem)));
+    }    
+}
+
+@media (max-width: 768px)
+{
+    .s88-partner__card
+    {
+        width: 200px;
+        height: 100%;
+    }
+
+    .s88-partner__figure
+    {
+        width: 100px;
+    }
+}

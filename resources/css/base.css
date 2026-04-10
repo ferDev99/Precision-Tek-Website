@@ -1,0 +1,81 @@
+/* ===================================================== */
+/* SCOPE88 CSS ARCHITECTURE: BASE */
+/* ===================================================== */
+
+/* ========================================== */
+/* FONTS */
+/* ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* ========================================== */
+/* RESET */
+/* ========================================== */
+*,
+*::before,
+*::after
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================================== */
+/* GLOBAL */
+/* ========================================== */
+html
+{
+    font-size: var(--s88-fs-base);
+    scroll-behavior: smooth;
+}
+
+body
+{
+    font-family: var(--s88-font-family-sans-serif);
+    color: var(--s88-color-white);
+    background-color: var(--s88-color-night);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================== */
+/* IMAGES */
+/* ========================================== */
+img
+{
+    max-width: 100%;
+    display: block;
+}
+
+/* ========================================== */
+/* LINKS */
+/* ========================================== */
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ========================================== */
+/* LISTS */
+/* ========================================== */
+ul
+{
+    list-style: none;
+}
+
+/* ========================================== */
+/* HEADINGS */
+/* ========================================== */
+h1,h2,h3,h4,h5,h6
+{
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px)
+{
+    .s88-visibility
+    {
+        display: none;
+    }
+}

@@ -1,0 +1,199 @@
+/* HEADER */
+.s88-header
+{
+    position: fixed;
+    width: 100%;
+    color: var(--s88-color-white);
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: transparent;
+    transition: background 0.3s ease-in-out;
+}
+
+.s88-header.scrolled
+{
+    background-color: var(--s88-color-black);
+}
+
+.s88-header__wrapper
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+/* === HEADER LOGO === */
+.s88-header__logo-figure
+{
+    width: 130px;
+    height: auto;
+    overflow: hidden;
+}
+
+.s88-header__logo-image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* === NAVIGATION MENU === */
+.s88-header__nav-list
+{
+    display: flex;
+    gap: 20px;
+}
+
+.s88-header__nav-item
+{
+    position: relative;
+}
+
+.s88-header__nav-link 
+{
+    display: flex;
+    align-items: center;
+    font-size: var(--s88-font-size-base);
+}
+
+.s88-header__nav-link i
+{
+    margin-left: 0.5rem;
+    transition: transform 0.3s ease-in-out;
+}
+
+.s88-header__nav-link:hover i
+{
+    transform: rotate(180deg);
+}
+
+.s88-header__nav-mega-menu
+{
+    /* CHANGED TO ABSOLUTE AND ADDED BRIDGE */
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 300px;
+    padding-top: 10px; /* This is the bridge that prevents it from disappearing */
+    
+    /* ANIMATION */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+/* SHOW MENU ON HOVER */
+.s88-header__nav-item:hover .s88-header__nav-mega-menu
+{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.s88-header__nav-arrow
+{
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid white;
+    position: absolute;
+    top: 0px; /* Adjusted to sit on top of the bridge */
+    left: 10px;
+}
+
+.s88-header__nav-mega
+{
+    /* CHANGED TO RELATIVE WITHIN THE WRAPPER */
+    position: relative;
+    background-color: var(--s88-color-white);
+    padding: 20px;
+    color: var(--color-black);
+    top: 0; /* Reset since wrapper handles height */
+    left: 0;
+    width: 100%;
+    border-bottom: 5px solid var(--s88-color-danger);
+    border-radius: 4px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Added for professional depth */
+}
+
+.s88-header__nav-mega-item
+{
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    padding: 10px;
+}
+
+.s88-header__nav-mega-item:hover
+{
+    background-color: var(--color-gray-100);
+}
+
+.s88-header__nav-mega-link
+{
+    display: flex;
+    justify-content: space-between; /* Makes icons align nicely */
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* === HEADER ACTION === */
+.s88-header__action
+{
+    display: flex;
+    align-items: center;
+}
+
+.s88-header__burger
+{
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+
+.s88-header__burger i
+{
+    color: var(--s88-color-white);
+    font-size: var(--s88-font-size-xl);
+}
+
+@media (max-width: 768px)
+{
+    .s88-container--lg
+    {
+        transition: 0.3s ease-in-out;
+    }
+
+    .s88-header__nav
+    {
+        display: none;
+    }
+
+    .s88-header.scrolled .s88-container--lg
+    {
+        padding-block: 20px;
+        transition: 0.3s ease-in-out;
+    }
+
+    .s88-header__phone-link
+    {
+        display: none;
+    }
+
+    .s88-header__burger
+    {
+        display: block;
+    }
+
+    .s88-header__logo-image
+    {
+        width: 80px;
+        height: auto;
+    }
+}

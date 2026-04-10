@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Get Your Vehicle Inject",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat, optio!",
+        "photo": "/assets/images/special-promo/get-your-vehicle.jpg",
+        "category": "tire"
+    },
+    {
+        "id": 2,
+        "name": "Listen To Your Tires",
+        "description": "Any Service",
+        "photo": "/assets/images/special-promo/TIRE MAINTENANCE SAFETY TIPS.jpg",
+        "category": "auto"
+    },
+    {
+        "id": 3,
+        "name": "Listen To Your Tires",
+        "description": "Any Service",
+        "photo": "/assets/images/special-promo/TIRE MAINTENANCE SAFETY TIPS.jpg",
+        "category": "auto"
+    },
+    {
+        "id": 4,
+        "name": "Listen To Your Tires",
+        "description": "Any Service",
+        "photo": "/assets/images/special-promo/TIRE MAINTENANCE SAFETY TIPS.jpg",
+        "category": "auto"
+    },
+    {
+        "id": 5,
+        "name": "Listen To Your Tires",
+        "description": "Any Service",
+        "photo": "/assets/images/special-promo/TIRE MAINTENANCE SAFETY TIPS.jpg",
+        "category": "auto"
+    },
+    {
+        "id": 6,
+        "name": "Listen To Your Tires",
+        "description": "Any Service",
+        "photo": "/assets/images/special-promo/TIRE MAINTENANCE SAFETY TIPS.jpg",
+        "category": "tire"
+    }
+]

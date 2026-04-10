@@ -1,0 +1,84 @@
+.s88-mission
+{
+    width: 100%;
+    min-height: 60dvh;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/yokohama-bg-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.s88-mission__header
+{
+    text-align: center;
+    width: 100%;
+}
+
+/* ======================================================= */
+/* EXPERTISE SECTION */
+/* ======================================================= */
+.s88-expertise__wrapper
+{
+    max-width: 1280px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 20px;
+    margin: 0 auto;
+}
+
+.s88-expertise__content
+{
+    flex: 1;
+    height: auto;
+}
+
+.s88-expertise__media
+{
+    /* RESPONSIVE FIX: Changed from width: 900px to flexible max-width */
+    flex: 1;
+    max-width: 900px;
+    width: 100%;
+    height: auto;
+}
+
+.s88-expertise__figure
+{
+    /* RESPONSIVE FIX: Ensures the container matches the media width */
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.s88-expertise__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-expertise__card:hover .s88-expertise__image
+{
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px)
+{
+    .s88-expertise__wrapper
+    {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .s88-expertise__figure
+    {
+        /* RESPONSIVE FIX: Prevents the 380px height from looking too tall on phones */
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}

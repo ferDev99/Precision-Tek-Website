@@ -1,0 +1,25 @@
+/* ====================================== */
+/* HERO SECTION */
+/* ====================================== */
+.s88-hero
+{
+    max-width: var(--s88-container-full);
+    width: 100%;
+    min-height: 60dvh;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/yokohama-bg-3.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+@media (max-width: 768px)
+{
+    .s88-hero
+    {
+        min-height: 100dvh;
+    }
+}

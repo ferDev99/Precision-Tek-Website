@@ -1,0 +1,115 @@
+/* ======================================================= */
+/* ABOUT US SECTION */
+/* ======================================================= */
+.s88-story
+{
+    width: 100%;
+    min-height: auto;
+    background-color: var(--s88-color-black);
+    position: relative;
+}
+
+.s88-story__wrapper
+{
+    display: grid;
+    /* Large video ratio */
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: clamp(30px, 5vw, 60px);
+    align-items: center;
+}
+
+.s88-story__content
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/* ======================================================= */
+/* BUTTON STYLE (SHARP EDGES) */
+/* ======================================================= */
+.s88-story__btn-link
+{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: var(--color-black);
+    font-family: var(--font-technor);
+    font-weight: 500;
+    font-size: var(--fs-base);
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    border-radius: 0; /* Removed border-radius */
+    transition: all 0.3s ease;
+}
+
+.s88-story__btn-link:hover
+{
+    background-color: #e31e24;
+    color: #ffffff;
+}
+
+/* ======================================================= */
+/* BIGGER VIDEO CONTAINER (SHARP EDGES) */
+/* ======================================================= */
+.s88-story__article
+{
+    width: 100%;
+}
+
+.about-us-video figure
+{
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.s88-story__video
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ======================================================= */
+/* RESPONSIVE: 1024px */
+/* ======================================================= */
+@media (max-width: 1024px)
+{
+    .s88-story__wrapper
+    {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 30px;
+    }
+}
+
+/* ======================================================= */
+/* RESPONSIVE: 768px */
+/* ======================================================= */
+@media (max-width: 768px)
+{
+    .s88-story__wrapper
+    {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .s88-story__article
+    {
+        order: 1;
+    }
+
+    .s88-story__content
+    {
+        order: 2;;
+    }
+
+    .s88-story__figure
+    {
+        max-width: 100%;
+    }
+}

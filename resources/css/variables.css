@@ -1,0 +1,155 @@
+/* ============================================================================= */
+/* SCOPE88 CSS ARCHITECTURE LAYERS: VARIABLES */
+/* ============================================================================= */
+
+:root
+{
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: COLOR  */
+    /* ======================================== */
+
+    /* ========== BASE COLOR ========== */
+    --s88-color-white:                  #ffffff;
+    --s88-color-black:                  #000000;
+
+    /* ========== THEME COLOR ========== */
+    --s88-color-blue:                   #0d6efd;
+    --s88-color-silver:                  #6c757d;
+    --s88-color-green:                  #198754;
+    --s88-color-yellow:                 #ffc107;
+    --s88-color-red:                    #a30000;
+    --s88-color-sky:                    #0dcaf0;
+    --s88-color-light:                  #f8f9fa;
+    --s88-color-night:                 #121212;
+
+    /* ========== LIGHT GRAYSCALE ========== */
+    --s88-color-white:                  #ffffff;
+    --s88-color-gray-100:               #f8f9fa;
+    --s88-color-gray-200:               #e9ecef;
+
+    /* ========== MEDIUM GRAYSCALE ========== */
+    --s88-color-gray-300:               #dee2e6;
+    --s88-color-gray-400:               #ced4da;
+    --s88-color-gray-500:               #adb5bd;
+
+    /* ========== DARK GRAYSCALE ========== */
+    --s88-color-gray-600:               #6c757d;
+    --s88-color-gray-700:               #495057;
+    --s88-color-gray-800:               #343a40;
+
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: TYPOGRAPHY  */
+    /* ======================================== */
+
+    /* ========== FONT FAMILIES ========== */
+    --s88-font-family-sans-serif:           "Roboto", sans-serif;
+
+    /* ========== FONT SIZE ========== */
+    --s88-font-size-based:                  clamp(0.75rem, 1.6vw, 1rem );
+    --s88-font-size-xs:                     clamp(1rem, 1rem + 0.5vw, 1.25rem );
+    --s88-font-size-sm:                     clamp(1.25rem, 1.1rem + 0.8vw, 1.5rem );
+    --s88-font-size-md:                     clamp(1.5rem, 1.2rem + 1.2vw, 1.75rem );
+    --s88-font-size-lg:                     clamp(1.75rem, 1.2rem + 1.2vw, 2rem );
+    --s88-font-size-xl:                     clamp(2rem, 2vw + 1rem, 3rem );
+    --s88-font-size-2xl:                    clamp(2.5rem, 3vw + 1rem, 3.5rem );
+
+    /* ========== FONT WEIGHT ========== */
+    --s88-font-weight-lighter:              lighter;
+    --s88-font-weight-light:                300;
+    --s88-font-weight-base:                 400;
+    --s88-font-weight-medium:               500;
+    --s88-font-weight-semibold:             600;
+    --s88-font-weight-bold:                 700;
+    --s88-font-weight-bolder:               bolder;
+
+    /* ========== LINE HEIGHT ========== */
+    --s88-line-height-none:                 1;
+    --s88-line-height-tight:                1.25;
+    --s88-line-height-base:                 1.6;
+
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: SPACING  */
+    /* ======================================== */
+
+    /* ========== FIXED SPACING ========== */
+    --s88-spacing-xs:                       0.25rem;
+    --s88-spacing-sm:                       0.5rem;
+    --s88-spacing-md:                       1rem;
+    --s88-spacing-lg:                       2rem;
+    --s88-spacing-xl:                       4rem;
+
+    /* ========== FLUID SCALE SPACING ========== */
+    --s88-sp-fluid-xs:                       clamp(0.75rem, 0.71rem + 0.18vw, 1rem);
+    --s88-sp-fluid-sm:                       clamp(1rem, 0.86rem + 0.71vw, 1.5rem);
+    --s88-sp-fluid-md:                       clamp(1.5rem, 1.21rem + 1.43vw, 2.5rem);
+    --s88-sp-fluid-lg:                       clamp(2.5rem, 1.79rem + 3.57vw, 5rem);
+    --s88-sp-fluid-xl:                       clamp(4rem, 2.86rem + 5.71vw, 8rem);
+    --s88-sp-fluid-2xl:                      clamp(5rem, 3.57rem + 7.14vw, 10rem);
+
+    --s88-gutter:          clamp(1rem, 5vw, 2.5rem);
+
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: SURFACE  */
+    /* ======================================== */
+
+    /* ======== BORDER RADIUS ====== */
+    --s88-border-raidus-xs:                 2px;
+    --s88-border-raidus-sm:                 4px;
+    --s88-border-raidus-md:                 8px;
+    --s88-border-raidus-lg:                 16px;
+    --s88-border-raidus-full:               9999px;
+
+    /* ========== BORDER WIDTH ========== */
+    --s88-border-width-thin:                1px;
+    --s88-border-width-thick:               2px;
+
+    /* ========== SHADOW ========== */
+    --s88-shadow-1:                         0 2px 4px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.1);                
+    --s88-shadow-2:                         0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);              
+    --s88-shadow-3:                         0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+    /* ========== TRANSITION ========== */
+    --s88-transition-fast:                  150ms ease;
+    --s88-transition-base:                  300ms ease;
+    --s88-transition-slow:                  500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: LAYER  */
+    /* ======================================== */
+
+    /* ========== BASE Z-INDEX ========== */
+    --s88-z-below:                          -1;
+    --s88-z-base:                           0;
+    --s88-z-above:                          1;
+
+    /* ========== UI COMPONENTS ========== */
+    --s88-z-nav:                            10;
+    --s88-z-dropdown:                       20;
+    --s88-z-sticky:                         30;
+
+    /* ========== OVERLAYS ========== */
+    --s88-z-backgrop:                       40;
+    --s88-z-modal:                          50;
+    --s88-z-toast:                          60;
+    --s88-z-tooltip:                        70;
+
+    /* ========== SYSTEM ========== */
+    ---s88-z-max:                            100;
+
+    /* ======================================== */
+    /* SCOPE88 DESIGN SYSTEM: BREAKPOINTS  */
+    /* ======================================== */
+
+    /* ========== CONTAINER WIDTH ========== */
+    --s88-container-xs:                     30rem; /* 480px */
+    --s88-container-sm:                     40rem; /* 640px */
+    --s88-container-md:                     60rem; /* 960px */
+    --s88-container-lg:                     80rem; /* 1280px */
+    --s88-container-xl:                     90rem; /* 1440px */
+    --s88-container-full:                   120rem; /* 1920px */
+
+    /* ========== ASPECT RATIO ========== */
+    --s88-ratio-video:                      16 / 9;
+    --s88-ratio-square:                     1 / 1;
+    --s88-ratio-portrait:                   3 / 4;
+}

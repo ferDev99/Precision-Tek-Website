@@ -1,0 +1,83 @@
+/* ====================================== */
+/* WHY CHOOSE US SECTION */
+/* ====================================== */
+.s88-advantage
+{
+    width: 100%;
+    min-height: auto;
+    background-color: var(--s88-color-black);
+    position: relative;
+    color: #ffffff;
+}
+
+.s88-advantage__header
+{
+    text-align: center;
+}
+
+.s88-advantage__wrapper
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: clamp(30px, 10dvh, 50px);
+}
+
+.s88-advantage__article
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.s88-advantage__figure
+{
+    margin: 0;
+    background-color: #5e5e5e3a;
+    /* Use a fixed size or clamp so it doesn't collapse */
+    width: 120px; 
+    height: 120px;
+    border-radius: 100%;
+    
+    /* Center the image inside the circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Reduce padding so the image has room to breathe */
+    padding: 25px; 
+}
+
+.s88-advantage__image
+{
+    /* Tell the image to be a percentage of the circle's size */
+    width: 100%;
+    height: 100%;
+    /* contain ensures it doesn't get cut off */
+    object-fit: contain; 
+    /* prevents the image from shrinking to 0 */
+    flex-shrink: 0; 
+}
+
+/* ====================================== */
+/* RESPONSIVE LOGIC */
+/* ====================================== */
+
+@media (max-width: 768px)
+{
+    .s88-advantage__wrapper
+    {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+
+    .s88-advantage__figure
+    {
+        width: 100px;
+        height: 100px;
+    }
+}

@@ -1,0 +1,105 @@
+.s88-service-page
+{
+    width: 100%;
+    min-height: 60dvh;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/yokohama-bg-3.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.s88-service-page__header
+{
+    text-align: center;
+}
+
+/* ========================================== */
+/* SERVICE LIST GRID */
+/* ========================================== */
+.s88-service-list
+{
+    width: 100%;
+    min-height: auto; 
+    padding-block: clamp(40px, 10vh, 100px); 
+    position: relative;
+}
+
+.s88-service-list__header
+{
+    text-align: center;
+}
+
+.s88-service-list__grid
+{
+    display: grid;
+    gap: 20px; 
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.s88-service-list__card
+{
+    width: 100%;
+    height: auto;
+}
+
+.s88-service-list__card-figure
+{
+    width: 100%;
+    height: 220px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.s88-service-list__card-image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.s88-service-list__card-info
+{
+    padding-top: clamp(18px, 4vw, 24px);
+}
+
+.s88-service-list__card-info .u-item-description
+{
+    padding-block: 20px;
+}
+
+.s88-service-list__btn-link
+{
+    display: inline-block;
+    align-self: flex-start;
+    color: var(--color-black);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-black);
+    padding: 10px 20px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-service-list__btn-link:hover
+{
+    background-color: var(--color-accent);
+    color: var(--color-white);
+}
+
+@media (max-width: 768px)
+{
+    .s88-service-list__grid
+    {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+    }
+
+    .s88-service-list__btn-link
+    {
+        width: 100%;
+        text-align: center;
+    }
+}

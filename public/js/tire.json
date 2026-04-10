@@ -1,0 +1,724 @@
+[
+    {
+        "id": 1,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 101,
+                "brand_id": 1,
+                "name": "Geolandar AT 4"
+            }
+        ],
+        "release_year": 2024,
+        "sizes": 
+        [
+            {
+                "model_id": 101,
+                "size": "265/70 R17",
+                "load_index": 115,
+                "speed_rating": "T"
+            }
+        ],
+        "type_family": "Geolandar",
+        "vehicle_type": "Pickup / SUV (All-Terrain)",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/geolandar_at_4_main.webp",
+                "secondary_photo": "/assets/images/tire/geolandar_at_4_secondary.webp",
+                "third_photo": "/assets/images/tire/geolandar_at_4_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 102,
+                "brand_id": 1,
+                "name": "Geolandar MT G003"
+            }
+        ],
+        "release_year": 2017,
+        "sizes": 
+        [
+            {
+                "model_id": 102,
+                "size": "285/70 R17",
+                "load_index": 121,
+                "speed_rating": "Q"
+            }
+        ],
+        "type_family": "Geolandar",
+        "vehicle_type": "Pickup / SUV (Mud-Terrain)",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/geolandar_mt_g003_main.webp",
+                "secondary_photo": "/assets/images/tire/geolandar_mt_g003_secondary.webp",
+                "third_photo": "/assets/images/tire/geolandar_mt_g003_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 103,
+                "brand_id": 1,
+                "name": "Geolandar AT G015"
+            }
+        ],
+        "release_year": 2016,
+        "sizes": 
+        [
+            {
+                "model_id": 103,
+                "size": "265/60 R18",
+                "load_index": 114,
+                "speed_rating": "Q"
+            }
+        ],
+        "type_family": "Geolandar",
+        "vehicle_type": "Pickup / SUV (Extreme All-Terrain)",
+        "stock": false,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/geolandar_at_g015_main.webp",
+                "secondary_photo": "/assets/images/tire/geolandar_at_g015_secondary.webp",
+                "third_photo": "/assets/images/tire/geolandar_at_g015_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 104,
+                "brand_id": 1,
+                "name": "Geolandar HT G056"
+            }
+        ],
+        "release_year": 2014,
+        "sizes": 
+        [
+            {
+                "model_id": 104,
+                "size": "255/60 R18",
+                "load_index": 108,
+                "speed_rating": "V"
+            }
+        ],
+        "type_family": "Geolandar",
+        "vehicle_type": "SUV / Highway Terrain",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/geolandar_ht_g056_main.webp",
+                "secondary_photo": "/assets/images/tire/geolandar_ht_g056_secondary.webp",
+                "third_photo": "/assets/images/tire/geolandar_ht_g056_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 105,
+                "brand_id": 1,
+                "name": "Geolandar CV G058"
+            }
+        ],
+        "release_year": 2020,
+        "sizes": 
+        [
+            {
+                "model_id": 105,
+                "size": "225/65 R17",
+                "load_index": 102,
+                "speed_rating": "H"
+            }
+        ],
+        "type_family": "Geolandar",
+        "vehicle_type": "Crossover (CUV) / Compact SUV",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/geolandar_cv_g058_main.webp",
+                "secondary_photo": "/assets/images/tire/geolandar_cv_g058_secondary.webp",
+                "third_photo": "/assets/images/tire/geolandar_cv_g058_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 301,
+                "brand_id": 1,
+                "name": "ADVAN A052"
+            }
+        ],
+        "release_year": 2016,
+        "sizes": 
+        [
+            {
+                "model_id": 301,
+                "size": "255/35 R19",
+                "load_index": 96,
+                "speed_rating": "Y"
+            }
+        ],
+        "type_family": "Advan",
+        "vehicle_type": "Luxury / Ultra-High Performance Sports",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/advan_a052_main.webp",
+                "secondary_photo": "/assets/images/tire/advan_a052_secondary.webp",
+                "third_photo": "/assets/images/tire/advan_a052_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 302,
+                "brand_id": 1,
+                "name": "ADVAN A055"
+            }
+        ],
+        "release_year": 2020,
+        "sizes": 
+        [
+            {
+                "model_id": 302,
+                "size": "245/40 R18",
+                "load_index": 97,
+                "speed_rating": "W"
+            }
+        ],
+        "type_family": "Advan",
+        "vehicle_type": "Extreme Performance / Track Day",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/advan_a055_main.webp",
+                "secondary_photo": "/assets/images/tire/advan_a055_secondary.webp",
+                "third_photo": "/assets/images/tire/advan_a055_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 303,
+                "brand_id": 1,
+                "name": "ADVAN APEX V601"
+            }
+        ],
+        "release_year": 2019,
+        "sizes": 
+        [
+            {
+                "model_id": 303,
+                "size": "225/45 R17",
+                "load_index": 94,
+                "speed_rating": "W"
+            }
+        ],
+        "type_family": "Advan",
+        "vehicle_type": "Sporty Sedan / Hatchback",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/advan_apex_v601_main.webp",
+                "secondary_photo": "/assets/images/tire/advan_apex_v601_secondary.webp",
+                "third_photo": "/assets/images/tire/advan_apex_v601_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 304,
+                "brand_id": 1,
+                "name": "ADVAN FLEVA V701"
+            }
+        ],
+        "release_year": 2016,
+        "sizes": 
+        [
+            {
+                "model_id": 304,
+                "size": "245/35 R20",
+                "load_index": 95,
+                "speed_rating": "Y"
+            }
+        ],
+        "type_family": "Advan",
+        "vehicle_type": "Ultra-High Performance Sports",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/advan_fleva_v701_main.webp",
+                "secondary_photo": "/assets/images/tire/advan_fleva_v701_secondary.webp",
+                "third_photo": "/assets/images/tire/advan_fleva_v701_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 305,
+                "brand_id": 1,
+                "name": "ADVAN NEOVA AD09"
+            }
+        ],
+        "release_year": 2022,
+        "sizes": 
+        [
+            {
+                "model_id": 305,
+                "size": "215/55 R17",
+                "load_index": 94,
+                "speed_rating": "W"
+            }
+        ],
+        "type_family": "Advan",
+        "vehicle_type": "Luxury Sedan (Premium Comfort)",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/advan_neova_ad09_main.webp",
+                "secondary_photo": "/assets/images/tire/advan_neova_ad09_secondary.webp",
+                "third_photo": "/assets/images/tire/advan_neova_ad09_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 401,
+                "brand_id": 1,
+                "name": "BluEarth-Van All Season RY61"
+            }
+        ],
+        "release_year": 2021,
+        "sizes": 
+        [
+            {
+                "model_id": 401,
+                "size": "205/55 R16",
+                "load_index": 91,
+                "speed_rating": "V"
+            }
+        ],
+        "type_family": "BluEarth",
+        "vehicle_type": "Sedan / Grand Touring",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/bluearth_van_as_ry61_main.webp",
+                "secondary_photo": "/assets/images/tire/bluearth_van_as_ry61_secondary.webp",
+                "third_photo": "/assets/images/tire/bluearth_van_as_ry61_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 402,
+                "brand_id": 1,
+                "name": "BluEarth WINTER V905"
+            }
+        ],
+        "release_year": 2017,
+        "sizes": 
+        [
+            {
+                "model_id": 402,
+                "size": "225/60 R18",
+                "load_index": 100,
+                "speed_rating": "H"
+            }
+        ],
+        "type_family": "BluEarth",
+        "vehicle_type": "Crossover (CUV) / SUV",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/bluearth_winter_v905_main.webp",
+                "secondary_photo": "/assets/images/tire/bluearth_winter_v905_secondary.webp",
+                "third_photo": "/assets/images/tire/bluearth_winter_v905_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 403,
+                "brand_id": 1,
+                "name": "BluEarth WINTER V906"
+            }
+        ],
+        "release_year": 2020,
+        "sizes": 
+        [
+            {
+                "model_id": 403,
+                "size": "185/65 R15",
+                "load_index": 88,
+                "speed_rating": "H"
+            }
+        ],
+        "type_family": "BluEarth",
+        "vehicle_type": "Compact / Passenger Car (Eco)",
+        "stock": true,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/bluearth_winter_v906_main.webp",
+                "secondary_photo": "/assets/images/tire/bluearth_winter_v906_secondary.webp",
+                "third_photo": "/assets/images/tire/bluearth_winter_v906_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "brands": 
+        [
+            {
+                "id": 1,
+                "name": "Yokohama"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 404,
+                "brand_id": 1,
+                "name": "BluEarth WINTER V906 SUV"
+            }
+        ],
+        "release_year": 2021,
+        "sizes": 
+        [
+            {
+                "model_id": 404,
+                "size": "215/45 R17",
+                "load_index": 91,
+                "speed_rating": "W"
+            }
+        ],
+        "type_family": "BluEarth",
+        "vehicle_type": "Passenger Car (Wet Grip)",
+        "stock": false,
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/bluearth_winter_v906_suv_main.webp",
+                "secondary_photo": "/assets/images/tire/bluearth_winter_v906_suv_secondary.webp",
+                "third_photo": "/assets/images/tire/bluearth_winter_v906_suv_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "brands": 
+        [
+            {
+                "id": 2,
+                "name": "Avid"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 702,
+                "brand_id": 2,
+                "name": "Avid Ascend GT"
+            }
+        ],
+        "release_year": 2018,
+        "sizes": 
+        [
+            {
+                "model_id": 702,
+                "size": "175/70 R13",
+                "load_index": 82,
+                "speed_rating": "T"
+            },
+            {
+                "model_id": 702,
+                "size": "165/65 R13",
+                "load_index": 73,
+                "speed_rating": "T"
+            }
+        ],
+        "type_family": "Avid",
+        "vehicle_type": "Passenger Car",
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/avid_ascend_gt_main.webp",
+                "secondary_photo": "/assets/images/tire/avid_ascend_gt_secondary.webp",
+                "third_photo": "/assets/images/tire/avid_ascend_gt_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "brands": 
+        [
+            {
+                "id": 2,
+                "name": "Avid"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 703,
+                "brand_id": 2,
+                "name": "Avid Ascend LX"
+            }
+        ],
+        "release_year": 2019,
+        "sizes": 
+        [
+            {
+                "model_id": 703,
+                "size": "175/70 R13",
+                "load_index": 82,
+                "speed_rating": "T"
+            },
+            {
+                "model_id": 703,
+                "size": "165/65 R13",
+                "load_index": 73,
+                "speed_rating": "T"
+            }
+        ],
+        "type_family": "Avid",
+        "vehicle_type": "Passenger Car",
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/avid_ascend_lx_main.webp",
+                "secondary_photo": "/assets/images/tire/avid_ascend_lx_secondary.webp",
+                "third_photo": "/assets/images/tire/avid_ascend_lx_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "brands": 
+        [
+            {
+                "id": 2,
+                "name": "Avid"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 704,
+                "brand_id": 2,
+                "name": "Avid TOURING S"
+            }
+        ],
+        "release_year": 2008,
+        "sizes": 
+        [
+            {
+                "model_id": 704,
+                "size": "175/70 R13",
+                "load_index": 82,
+                "speed_rating": "T"
+            },
+            {
+                "model_id": 704,
+                "size": "165/65 R13",
+                "load_index": 73,
+                "speed_rating": "T"
+            }
+        ],
+        "type_family": "Avid",
+        "vehicle_type": "Passenger Car",
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/avid_touring_s_main.webp",
+                "secondary_photo": "/assets/images/tire/avid_touring_s_secondary.webp",
+                "third_photo": "/assets/images/tire/avid_touring_s_full.webp"
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "brands": 
+        [
+            {
+                "id": 2,
+                "name": "Avid"
+            }
+        ],
+        "models": 
+        [
+            {
+                "id": 705,
+                "brand_id": 2,
+                "name": "Avid ENVigor ZPS"
+            }
+        ],
+        "release_year": 2010,
+        "sizes": 
+        [
+            {
+                "model_id": 705,
+                "size": "175/70 R13",
+                "load_index": 82,
+                "speed_rating": "T"
+            },
+            {
+                "model_id": 705,
+                "size": "165/65 R13",
+                "load_index": 73,
+                "speed_rating": "T"
+            }
+        ],
+        "type_family": "Avid",
+        "vehicle_type": "Passenger Car",
+        "photos": 
+        [
+            {
+                "main_photo": "/assets/images/tire/avid_envigor_zps_main.webp",
+                "secondary_photo": "/assets/images/tire/avid_envigor_zps_secondary.webp",
+                "third_photo": "/assets/images/tire/avid_envigor_zps_full.webp"
+            }
+        ]
+    }
+]

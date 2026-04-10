@@ -1,0 +1,86 @@
+.s88-autoservice
+{
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    background: linear-gradient(0deg,#12121212, #12121212), linear-gradient(180deg,#00000000, #000000), url("/assets/images/services/auto_parts.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.s88-autoservice__wrapper
+{
+    display: flex;
+    gap: clamp(1rem, 5vw, 2.5rem);
+    position: relative;
+}
+
+/* ==================== */
+/* MEDIA  */
+/* ==================== */
+
+.s88-autoservice__media
+{
+    position: relative;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.s88-autoservice-card__figure
+{
+    margin: 0;
+    aspect-ratio: 16 / 9;
+    width: 500px;
+    height: 360px;
+    overflow: hidden;
+    padding: var(--s88-padding);
+    background-color: var(--s88-color-red);
+}
+
+.s88-autoservice-card__image 
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out, opacity 0.4s ease-in-out;
+    -webkit-mask-image: linear-gradient(to top, transparent 0%, black 100%);
+    mask-image: linear-gradient(to top, transparent 0%, black 100%);
+}
+
+.s88-autoservice__media:hover .s88-autoservice-card__image
+{
+    transform: scale(1.1);
+}
+
+/* ==================== */
+/* CONTENT  */
+/* ==================== */
+
+.s88-autoservice__content
+{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.s88-autoservice__content-wrapper
+{
+    display: flex;
+}
+
+.s88-autoservice__list
+{
+    width: 100%;
+}
+
+@media (max-width: 768px)
+{
+    .s88-autoservice__wrapper
+    {
+        display: flex;
+        flex-direction: column;
+    }
+}

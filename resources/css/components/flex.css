@@ -1,0 +1,6 @@
+.s88-c-flex-between
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

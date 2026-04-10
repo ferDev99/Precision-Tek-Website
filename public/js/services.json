@@ -1,0 +1,76 @@
+[
+    {
+        "id": 1,
+        "name": "Auto Parts Supply",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/auto_parts.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Periodic Maintenance",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/periodic_maintanence.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Change Oil",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/change_oil.png"
+    },
+    {
+        "id": 4,
+        "name": "Underchassis",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/underchassis.jpg"
+    },
+
+    {
+        "id": 5,
+        "name": "Brake System",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/brale_system.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Battery",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/battery.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Computer Diagnostic-Scanner",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/computer_diagnostic_scanner.webp"
+    },
+    {
+        "id": 8,
+        "name": "Troubleshooting",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/troubleshooting.avif"
+    },
+
+    {
+        "id": 9,
+        "name": "Tire Changing",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/tire_changing.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Wheel Alignment",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/wheel_alignment.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Balancing",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/balancing.webp"
+    },
+    {
+        "id": 12,
+        "name": "Vulcanizing",
+        "description": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nesciunt excepturi iure quos sunt aspernatur. Esse itaque maxime quod autem aspernatur!",
+        "photo": "/assets/images/services/vulcanizing.jpg"
+    }
+]

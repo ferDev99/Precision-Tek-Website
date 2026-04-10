@@ -1,0 +1,26 @@
+.s88-c-grid
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+.s88-c-grid--compact
+{
+    gap: 1rem;
+}
+
+.s88-c-grid--wide
+{
+    gap: 3rem;
+}
+
+.s88-c-grid--2
+{
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.s88-c-grid--4
+{
+    grid-template-columns: repeat(4, 1fr);
+}

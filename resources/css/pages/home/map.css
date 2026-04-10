@@ -1,0 +1,31 @@
+/* ====================================== */
+/* MAP SECTION */
+/* ====================================== */
+/* Container to center the map and limit max width */
+.container.map-content
+{
+    width: 100%;
+}
+
+/* The wrapper that controls the shape */
+.map-responsive
+{
+    position: relative;
+    width: 100%;
+    /* This creates a cinematic widescreen feel (21:9) */
+    /* Use 16 / 9 for standard widescreen */
+    aspect-ratio: 21 / 9; 
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* The actual iframe inside */
+.map-responsive iframe
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}

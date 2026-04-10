@@ -1,0 +1,153 @@
+/* ======================================== */
+/* SCOPE88 DESIGN SYSTEM: padding  */
+/* ======================================== */
+
+.s88-u-padding-top
+{
+    padding-top: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-top
+{
+    padding-top: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-top
+{
+    padding-top: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-top
+{
+    padding-top: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-top
+{
+    padding-top: var(--s88-spacing-xl);
+}
+
+.s88-u-padding-bottom
+{
+    padding-bottom: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-bottom
+{
+    padding-bottom: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-bottom
+{
+    padding-bottom: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-bottom
+{
+    padding-bottom: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-bottom
+{
+    padding-bottom: var(--s88-spacing-xl);
+}
+
+.s88-u-padding-left
+{
+    padding-left: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-left
+{
+    padding-left: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-left
+{
+    padding-left: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-left
+{
+    padding-left: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-left
+{
+    padding-left: var(--s88-spacing-xl);
+}
+
+.s88-u-padding-right
+{
+    padding-right: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-right
+{
+    padding-right: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-right
+{
+    padding-right: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-right
+{
+    padding-right: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-right
+{
+    padding-right: var(--s88-spacing-xl);
+}
+
+.s88-u-padding-block
+{
+    padding-block: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-block
+{
+    padding-block: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-block
+{
+    padding-block: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-block
+{
+    padding-block: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-block
+{
+    padding-block: var(--s88-spacing-xl);
+}
+
+.s88-u-padding-inline
+{
+    padding-inline: var(--s88-spacing-xs);
+}
+
+.s88-u-padding--sm-inline
+{
+    padding-inline: var(--s88-spacing-sm);
+}
+
+.s88-u-padding--md-inline
+{
+    padding-inline: var(--s88-spacing-md);
+}
+
+.s88-u-padding--lg-inline
+{
+    padding-inline: var(--s88-spacing-lg);
+}
+
+.s88-u-padding--xl-inline
+{
+    padding-inline: var(--s88-spacing-xl);
+}

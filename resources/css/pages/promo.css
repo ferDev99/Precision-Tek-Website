@@ -1,0 +1,231 @@
+.s88-sale
+{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    min-height: 60dvh;
+    background-color: #1a1a1a;
+    /* Allows vertical scrolling while swiping horizontally */
+    touch-action: pan-y;
+}
+
+.s88-sale__wrapper
+{
+    width: 100%;
+    height: 100%;
+}
+
+.s88-sale__slider
+{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.s88-sale__figure
+{
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.s88-sale__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Prevents "ghosting" or dragging the image file during a swipe */
+    pointer-events: none;
+}
+
+.s88-sale__pagination
+{
+    position: absolute;
+    bottom: clamp(15px, 4vw, 35px);
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.s88-sale__pagination-dot
+{
+    width: clamp(25px, 5vw, 45px);
+    height: 6px;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.s88-sale__pagination-dot.active
+{
+    background: #a30000;
+    width: clamp(40px, 8vw, 70px);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+
+
+/* ===================================================== */
+/* SPECIAL OFFER */
+/* ===================================================== */
+.s88-special-offer
+{
+    background-color: var(--s88-color-black);
+}
+
+.s88-special-offer-hero
+{
+    position: relative;
+    width: 100%;
+    min-height: 500px;
+    background: linear-gradient(0deg,#00000000, #000000), url("/assets/images/special-promo/special-offer-hero.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s88-special-offer__title
+{
+    text-align: center;
+}
+
+/* ===================================================== */
+/* SPECIAL OFFER HEADER */
+/* ===================================================== */
+.s88-special-offer__header
+{
+    text-align: center;
+}
+
+/* ===================================================== */
+/* TIRE DEALS PROMO */
+/* ===================================================== */
+.s88-tire
+{
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    background-color: var(--s88-color-black);
+}
+
+.s88-tire__grid-list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.s88-tire__card
+{
+    width: 100%;
+    height: auto;
+}
+
+.s88-tire__figure
+{
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.s88-tire__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-tire__image:hover
+{
+    transform: scale(1.1);
+}
+
+.s88-auto-repair__grid-list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.s88-auto-repair__card
+{
+    width: 100%;
+    height: auto;
+}
+
+.s88-auto-repair__figure
+{
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.s88-auto-repair__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-auto-repair__image:hover
+{
+    transform: scale(1.1);
+}
+
+/* ================================ */
+.s88-offer
+{
+    background-color: var(--s88-color-black);
+}
+
+.parents
+{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.child:nth-child(1)
+{ 
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.child
+{
+    border: 2px solid var(--s88-color-gray-700);
+    padding: var(--s88-spacing-md);
+    border-radius: 12px;
+    
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 100%;
+}
+
+@media (max-width: 768px)
+{
+    .s88-tire__grid-list
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .s88-auto-repair__grid-list
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

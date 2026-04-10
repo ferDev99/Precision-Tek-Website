@@ -1,0 +1,119 @@
+.s88-footer
+{
+    width: 100%;
+    min-height: auto;
+    background-color: var(--s88-color-black);
+}
+
+.s88-footer__content
+{
+    position: relative;
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* INFORMATION */
+.s88-footer__info-column
+{
+    width: 100%;
+}
+
+.s88-footer__info-figure
+{
+    width: 180px;
+    height: auto;
+    overflow: hidden;
+}
+
+.s88-footer__info-image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.s88-footer__social-list
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.s88-footer__social-item
+{
+    background-color: var(--s88-color-gray-700);
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+.s88-footer__social-item:hover
+{
+    transform: scale(1.1);
+}
+
+.s88-footer__social-figure
+{
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+}
+
+.s88-footer__social-image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* QUICK LINK & COMPANY */
+.s88-footer__link-column
+{
+    width: 280px;
+}
+
+.s88-footer__nav-item
+{
+    padding-block: 3px;
+    color: var(--s88-color-gray-500);
+    transition: 0.3s ease-in-out;
+}
+
+.s88-footer__nav-item:hover
+{
+    color: var(--s88-color-white);
+}
+
+/* REACH US */
+.s88-footer__contact-column
+{
+    width: 680px;
+}
+
+.s88-footer__contact-item
+{
+    padding-block: 3px;
+    color: var(--s88-color-gray-500);
+    transition: 0.3s ease-in-out;
+}
+
+.s88-footer__contact-item:hover
+{
+    color: var(--s88-color-white);
+}
+
+/* RESPONSIVE DESKTOP & TABLET */
+@media (max-width: 768px)
+{
+
+    .s88-footer__content
+    {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+}

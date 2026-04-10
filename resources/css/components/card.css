@@ -1,0 +1,71 @@
+/* ======================================== */
+/* SCOPE88 DESIGN SYSTEM: CARD COMPONENT    */
+/* ======================================== */
+
+.s88-c-card
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.s88-c-card__figure
+{
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    padding: var(--s88-padding);
+    background-color: var(--s88-color-white);
+    overflow: hidden;
+}
+
+.s88-c-card__image
+{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease-in-out;
+    will-change: transform;
+}
+
+.s88-c-card:hover .s88-c-card__image
+{
+    transform: scale(1.1);
+}
+
+.s88-c-card__title
+{
+    font-size: var(--s88-font-size-xs);
+    font-weight: var(--s88-font-weight-semibold);
+    font-family: var(--s88-font-family-sans-serif);
+    text-transform: uppercase;
+}
+
+/* ======================================== */
+/* NEW: SHAPE MODIFIERS                     */
+/* ======================================== */
+
+.s88-c-card__figure--rect
+{
+    aspect-ratio: 16 / 9;
+}
+
+.s88-c-card__figure--portrait
+{
+    aspect-ratio: 3 / 4;
+}
+
+/* ======================================== */
+/* NEW: OBJECT-FIT MODIFIERS                */
+/* ======================================== */
+
+.s88-c-card__image--cover
+{
+    object-fit: cover;
+}
+
+.s88-c-card__image--fill
+{
+    object-fit: fill;
+}

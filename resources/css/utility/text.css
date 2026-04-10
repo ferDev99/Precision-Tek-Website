@@ -1,0 +1,160 @@
+/* ===================================================== */
+/* SCOPE88 DESIGN SYSTEM: TYPOGRAPHY ROLE UTILITIES        */
+/* ===================================================== */
+
+.s88-u-hero-title
+{
+    font-family: var(--s88-font-family-sans-serif);
+    font-size: var(--s88-font-size-2xl);
+    font-weight: var(--s88-font-weight-bolder);
+    line-height: var(--s88-line-height-tight);
+}
+
+.s88-u-title
+{
+    font-family: var(--s88-font-family-sans-serif);
+    font-size: var(--s88-font-size-xl);
+    font-weight: var(--s88-font-weight-bold);
+    line-height: var(--s88-line-height-tight);
+}
+
+.s88-u-subtitle
+{
+    font-family: var(--s88-font-family-sans-serif);
+    font-size: var(--s88-font-size-xs);
+    font-weight: var(--s88-font-weight-base);
+    line-height: var(--s88-line-height-tight);
+}
+
+.s88-u-paragraph
+{
+    font-family: var(--s88-font-family-sans-serif);
+    font-size: var(--s88-font-size-xs);
+    font-weight: var(--s88-font-weight-base);
+    line-height: var(--s88-line-height-tight);
+}
+
+/* ===================================================== */
+/* SCOPE88 DESIGN SYSTEM: TEXT MODIFIER UTILITIES        */
+/* ===================================================== */
+
+/* --- 1. TEXT ALIGNMENT --- */
+.s88-u-text-left
+{
+    text-align: left !important; 
+}
+
+.s88-u-text-center
+{
+    text-align: center !important;
+}
+
+.s88-u-text-right
+{
+    text-align: right !important;
+}
+
+.s88-u-text-justify
+{
+    text-align: justify !important;
+}
+
+/* --- 2. TEXT TRANSFORM (Case) --- */
+.s88-u-text-upper  
+{
+    text-transform: uppercase !important;
+}
+
+.s88-u-text-lower  
+{
+    text-transform: lowercase !important;
+}
+
+.s88-u-text-caps    
+{
+    text-transform: capitalize !important;
+}
+
+.s88-u-text-none    
+{ 
+    text-transform: none !important; 
+}
+
+/* --- 3. FONT WEIGHTS --- */
+.s88-u-weight-light  
+{ 
+    font-weight: var(--s88-font-weight-light) !important; 
+}
+
+.s88-u-weight-reg    
+{ 
+    font-weight: var(--s88-font-weight-reg) !important; 
+}
+
+.s88-u-weight-med    
+{ 
+    font-weight: var(--s88-font-weight-) !important; 
+}
+
+.s88-u-weight-bold   
+{ 
+    font-weight: var(--s88-font-weight-bold) !important; 
+}
+
+/* --- 4. COLOR OVERRIDES --- */
+.s88-u-color-pri     
+{ 
+    color: var(--s88-brand-pri) !important; 
+}
+
+.s88-u-color-acc     
+{ 
+    color: var(--s88-brand-acc) !important; 
+}
+
+.s88-u-color-main    
+{ 
+    color: var(--s88-theme-tx-main) !important; 
+}
+
+.s88-u-color-muted   
+{ 
+    color: var(--s88-theme-tx-muted) !important; 
+}
+
+.s88-u-color-inv    
+{ 
+    color: var(--s88-tx-inv) !important; 
+} 
+
+/* --- 5. VISUAL POLISH --- */
+.s88-u-italic        
+{ 
+    font-style: italic !important; 
+}
+
+.s88-u-no-select     
+{ 
+    user-select: none !important; 
+} 
+
+.s88-u-truncate      
+{ 
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important; 
+}
+
+/* ===================================================== */
+/* SCOPE88 DESIGN SYSTEM: TEXT COLOR UTILITIES        */
+/* ===================================================== */
+
+.s88-u-text-white
+{
+    color: var(--s88-color-white);
+}
+
+.s88-u-text-default
+{
+    color: var(--s88-color-black);
+}
